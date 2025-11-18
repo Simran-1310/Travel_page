@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        .parent{
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+        }
+        .banner{
+            background-image: url(tower.webp);
+            height: 80%;
+            width: 100%;
+            background-size: cover;
+            background-repeat: no-repeat;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+        
+        .main_page{
+            z-index: 1;
+        }
+        .top{
+            height: 10%;
+            display: flex;
+            justify-content: space-around;
+            width: 100%;
+        }
+        .menu_bar{
+            
+        }
+        ul{
+            float: left;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+            
+        }
+        ul li{
+            list-style: none;
+           
+        }
+        ul li a{
+            text-decoration: none;
+            color: black;
+        }
+        .top_last{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 16%;
+        }
+        .btn{
+            height: 35px;
+            width: 65px;
+            background-color: black;
+            color: white;
+            border-radius: 6px;
+        }
+        .drop_down{
+            border: none;
+            background: none;
+        }
+        .btn2{
+            border: none;
+            background: none;
+        }
+        .para{
+            font-size: 40px;
+            
+        }
+        .symbol{
+            height: 30px;
+            width: 30px;
+        }
+        .div2{
+            display: flex;
+            gap:1rem;
+            background-color: rgb(0,0,0,0.7);
+            color: white;
+            height: 9vh;
+            width: 40%;
+            border-top-right-radius: 10px;
+            border-top-left-radius: 10px;
+            margin-top: 3%;
+        }
+        #flight2{
+            background-color: white;
+            color: black;
+            border-top-left-radius: 10px;
+        }
+        .flight{
+            width: 33%;
+            display: flex;
+            align-items: center;
+        }
+        .content{
+            width: 90%;
+            height: 30vh;
+            background-color: white;
+            /* border-radius: 10px; */
+            border-top-right-radius: 10px;
+            border-bottom-right-radius: 10px;
+            border-bottom-left-radius: 10px;
+            box-shadow: 10px 10px 30px rgb(216, 207, 207);
+            z-index: 1;
+            position: relative;
+        }
+        .lists{
+            width: 40%;
+            display: flex;
+            gap: 1.5rem;
+        }
+        .booking{
+            display: flex;
+            justify-content: space-around;
+        }
+        .from{
+            border: 1px solid grey;
+            height: 100px;
+            width: 25%;
+            border-radius: 5px;
+            margin-top: 1rem;
+            
+        }
+        .from p{
+            margin: 5px 0;
+            margin-left: 5px;
+        }
+
+        .from h2{
+            margin: 5px 0;
+            margin-left: 5px;
+        }
+        #div3{
+            display: flex;
+            width: 40%;
+            gap: 2rem;
+        }
+        .btn3{
+            color: white;
+            background-color: black;
+            padding: 10px 15px;
+            border-radius: 5px;
+            /* margin-left: 77%;
+            margin-top: -120px; */
+            z-index: 2;
+            position: absolute;
+            top: 87%;
+            right: 12%;
+        }
+        .middle_portion{
+            margin-left: 5%;
+        }
+        .span1{
+            margin-left: 25px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="banner"></div>
+        <div class="main_page">
+          <div class="top">
+            <div class="heading">
+                <h3>FlyHigh</h3>
+            </div>
+            <div class="menu_bar">
+                <ul>
+                  <li><a href="#">Holiday Packages</a></li>
+                  <li><a href="#">Flight Schedule</a></li>
+                  <li><a href="#">Account Settings</a></li>
+                  <li><a href="#">Manage Booking</a></li>
+                 </ul>
+            </div>
+            <div class="top_last">
+                <p>Register</p>
+                <button class="btn">Sign In</button>
+                <select class="drop_down">
+                    <option>EN</option>
+                    <option>Hindi</option>
+                </select>
+            </div>
+        </div>
+        <div class="middle_portion">
+            <div class="text">
+                <p class="para">Hey Buddy! where are you<br> <b>Flying</b> to?</p>
+                <button class="btn2">Explore Now &rarr;</button>
+            </div>
+            <div class="div2">
+                <div class="flight" id="flight2">
+                    <img src="flight.png" class="symbol"><span>Flight</span>
+                </div>
+                <div class="flight">
+                    <img src="hotel.png" class="symbol"><span>Hotel</span>
+                </div>
+                <div class="flight">
+                    <img src="car.png" class="symbol"><span>Rent a car</span>
+                </div>
+            </div>
+            <div class="content">
+                <div class="lists">
+                    <select class="drop_down">
+                        <option>Round Trip</option>
+                        <option></option>
+                    </select>
+                    <select class="drop_down">
+                        <option>02 passangers</option>
+                        <option></option>
+                    </select>
+                    <select class="drop_down">
+                        <option>Business class</option>
+                        <option></option>
+                    </select>
+                </div>
+
+                <div class="booking">
+                   <div class="from">
+                    <p>From</p>
+                    <h2>Behance</h2>
+                    <p>BHN,North America,USA</p>
+                   </div>
+                   <div class="from">
+                    <p>To</p>
+                    <h2>Dribbble</h2>
+                    <p>DRB,Cape Town,South Africa</p>
+                   </div>
+                   <div class="from" id="div3">
+                        <div class="child">
+                            <p>DEPARTURE</p>
+                            <h2>Fri,22 Mar <img src="calender.png" class="symbol"></h2>
+                            <p>Prev<span class="span1">Next</span></p>
+                        </div>
+                        <div class="child">
+                            <p>RETURN</p>
+                            <h2>Mon,2 Apr <img src="calender.png" class="symbol"></h2>
+                            <p>Prev <span class="span1">Next</span></p>
+                        </div>
+                    </div>
+                </div>
+                
+              </div>
+              <button class="btn3">Search Flights   &rarr;</button>
+          </div>
+        </div>
+    </div>
+</body>
+</html>
